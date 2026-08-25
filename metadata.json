@@ -1,0 +1,6 @@
+{
+  "name": "CARBONCHAIN - Blockchain Carbon Credit Trading Platform",
+  "description": "An industry-oriented academic blockchain simulation demonstrating transparent ownership, traceability, trading, and irreversible retirement of simulated carbon credits on Ethereum.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
